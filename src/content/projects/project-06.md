@@ -25,7 +25,7 @@ Links:
 - [Paper](/suli/PNNL%20F2022%20Paper%20Final%20Draft.pdf)
 - [Certificate of Completion](/suli/Certificate.pdf)
 
-Acknowledgements
+Acknowledgements:
 - Derek Tropf - Mentor
 - Melissa Swift -  Co-Mentor
 - Joshua Harrison
