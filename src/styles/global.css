@@ -7,8 +7,8 @@
     --text-light: #1e1e2e; 
     --text-link: #78c2ad;
     --underline: #375a7f;
-    --header: 'Pacifico', cursive;
-    --body: 'Josefin Sans', sans-serif; 
+    --header: 'Noto', serif;
+    --body: 'Noto', sans-serif; 
 }
 
 html {
