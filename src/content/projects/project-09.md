@@ -1,6 +1,6 @@
 ---
 title: 'Foil Card Shader'
-description: "A tool for Tabletop Simulator modders to create custom foil cards easily."
+description: "Tool for Modders to Create Custom Foil Cards"
 image:
     url: '/shaders/foil_cards.png'
     alt: 'icon'

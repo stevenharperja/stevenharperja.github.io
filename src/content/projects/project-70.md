@@ -1,6 +1,6 @@
 ---
 title: 'Neural Network from scratch'
-description: 'A basic fully-connected NN using only Python and Numpy'
+description: 'Built using only Python and Numpy'
 image:
     url: '/mnist.jpg'
     alt: 'MNIST image'
@@ -18,6 +18,8 @@ github: https://github.com/stevenharperja/NN-from-scratch
 date: Spring 2021
 ---
 
-A simple feed-forward neural network built using Numpy.
+A neural network built using Numpy for my machine learning class. 
 
-Achieved 96% accuracy on test set when trained on the MNIST dataset
+It uses stochastic gradient descent, multithreading with numpy, and three feed-forward layers with custom classes.
+
+It achieved 96% accuracy on the MNIST dataset.
