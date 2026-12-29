@@ -2,7 +2,7 @@
 title: 'Reverse Image Search Engine'
 description: "Internship at Pacific Northwest National Laboratory"
 image:
-    url: '/suli/pnnl.png'
+    url: '/suli/vector_search.png'
     alt: 'icon'
 video: ''
 worksImage1:
