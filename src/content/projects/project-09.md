@@ -1,6 +1,6 @@
 ---
 title: 'Foil Card Shader'
-description: "Tool for Modders to Create Custom Foil Cards"
+description: "Tool for modders to create custom foil cards"
 image:
     url: '/shaders/foil_cards.png'
     alt: 'icon'

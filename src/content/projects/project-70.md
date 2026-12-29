@@ -1,5 +1,5 @@
 ---
-title: 'Neural Network from scratch'
+title: 'Neural Network from Scratch'
 description: 'Built using only Python and Numpy'
 image:
     url: '/mnist.jpg'

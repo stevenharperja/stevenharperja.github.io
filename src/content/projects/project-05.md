@@ -1,6 +1,6 @@
 ---
 title: 'Low Resource Machine Translation'
-description: "Machine Translation Techniques for Old Assyrian to English"
+description: "Machine translation techniques for Old Assyrian to English"
 image:
     url: '/thesis/icon.jpg'
     alt: 'icon'

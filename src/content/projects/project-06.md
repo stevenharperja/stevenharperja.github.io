@@ -1,6 +1,6 @@
 ---
 title: 'Reverse Image Search Engine'
-description: "Internship at Pacific Northwest National Laboratory"
+description: "Internship project at Pacific Northwest National Laboratory"
 image:
     url: '/suli/vector_search.png'
     alt: 'icon'

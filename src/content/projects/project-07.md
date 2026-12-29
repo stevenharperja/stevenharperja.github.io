@@ -1,6 +1,6 @@
 ---
 title: 'Make All Superheroes Kiss!'
-description: "Super Hero Dating Show Video Game"
+description: "Super hero dating show video game"
 image:
     url: '/gamejams/dating_show.png'
     alt: 'icon'
